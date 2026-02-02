@@ -1,0 +1,25 @@
+Node.js is a runtime environemnt 
+allows javascript to run outside the broswr
+built on Chrome v8 engine
+
+package json - name and contents of the project(very imp)
+
+NPM manages packages and libraries (node pckage manager)
+-manage dependencies
+-create and publish own packages
+
+-server must run continously
+-when we purchase a domain we ge t tht domain to our personal ip address
+-framework : bundle of packages 
+
+-express is like a box and we nee dto open the box to access the items
+-express.js is a framework for node.js'
+-Used for:
+   Routing 
+   Middleware
+   REST APIS
+-Tracks changes of the file - Git
+What is Git?
+Git is version control system used to leep track of chnages made in your code
+Created by Linus Torvalds
+Features : Distributed,Fast and lightweight
